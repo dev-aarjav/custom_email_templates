@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <data>
+    <template id="custom_final_footer" inherit_id="mail.mail_notification_layout">
+      <xpath expr="//div[span[@id='mail_unfollow']]" position="replace">
+        <div t-if="show_footer" style="color: #555555; font-size:11px; text-align: center; margin-top: 16px;">
+          Powered by
+          <a target="_blank"
+             href="https://www.eglogics.com"
+             t-att-style="'color: ' + (company.email_secondary_color or '#875A7B') + ';'">
+            Eg 
+          </a>
+        </div>
+      </xpath>
+    </template>
+  </data>
+</odoo>
